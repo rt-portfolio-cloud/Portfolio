@@ -1,0 +1,96 @@
+{
+  "source_filename": "dummy_invoice.pdf",
+  "invoice_date": "2026-11-20",
+  "payment_date": "2026-12-27",
+  "driving_month": "2026-10",
+  "total_usage": 150000,
+  "vehicle_discount_total": -30000,
+  "special_discount": -5000,
+  "final_invoice_amount": 115000,
+  "cards": [
+    {
+      "card_number": "0000-0000-0001",
+      "vehicle_number": "品川 300 あ 0001",
+      "usage_count": 10,
+      "usage_amount": 12500,
+      "vehicle_discount": -2500
+    },
+    {
+      "card_number": "0000-0000-0002",
+      "vehicle_number": "品川 300 あ 0002",
+      "usage_count": 10,
+      "usage_amount": 12500,
+      "vehicle_discount": -2500
+    },
+    {
+      "card_number": "0000-0000-0003",
+      "vehicle_number": "品川 300 あ 0003",
+      "usage_count": 10,
+      "usage_amount": 12500,
+      "vehicle_discount": -2500
+    },
+    {
+      "card_number": "0000-0000-0004",
+      "vehicle_number": "品川 300 あ 0004",
+      "usage_count": 10,
+      "usage_amount": 12500,
+      "vehicle_discount": -2500
+    },
+    {
+      "card_number": "0000-0000-0005",
+      "vehicle_number": "品川 300 あ 0005",
+      "usage_count": 10,
+      "usage_amount": 12500,
+      "vehicle_discount": -2500
+    },
+    {
+      "card_number": "0000-0000-0006",
+      "vehicle_number": "品川 300 あ 0006",
+      "usage_count": 10,
+      "usage_amount": 12500,
+      "vehicle_discount": -2500
+    },
+    {
+      "card_number": "0000-0000-0007",
+      "vehicle_number": "品川 300 あ 0007",
+      "usage_count": 10,
+      "usage_amount": 12500,
+      "vehicle_discount": -2500
+    },
+    {
+      "card_number": "0000-0000-0008",
+      "vehicle_number": "品川 300 あ 0008",
+      "usage_count": 10,
+      "usage_amount": 12500,
+      "vehicle_discount": -2500
+    },
+    {
+      "card_number": "0000-0000-0009",
+      "vehicle_number": "品川 300 あ 0009",
+      "usage_count": 10,
+      "usage_amount": 12500,
+      "vehicle_discount": -2500
+    },
+    {
+      "card_number": "0000-0000-0010",
+      "vehicle_number": "品川 300 あ 0010",
+      "usage_count": 10,
+      "usage_amount": 12500,
+      "vehicle_discount": -2500
+    },
+    {
+      "card_number": "0000-0000-0011",
+      "vehicle_number": "品川 300 あ 0011",
+      "usage_count": 10,
+      "usage_amount": 12500,
+      "vehicle_discount": -2500
+    },
+    {
+      "card_number": "0000-0000-0012",
+      "vehicle_number": "品川 300 あ 0012",
+      "usage_count": 10,
+      "usage_amount": 12500,
+      "vehicle_discount": -2500
+    }
+  ]
+}
